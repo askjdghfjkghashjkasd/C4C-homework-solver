@@ -1,0 +1,17 @@
+{
+  "name": "homework-solver",
+  "version": "1.0.0",
+  "description": "作业自动求解与排版流水线：解析 -> 确定性求解 -> 排版输出（HTML/PDF 就绪）",
+  "type": "module",
+  "bin": {
+    "homework-solver": "./src/cli.mjs"
+  },
+  "scripts": {
+    "test": "node tests/test.mjs",
+    "demo": "node src/cli.mjs samples/homework.md --out output"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}
